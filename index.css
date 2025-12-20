@@ -416,6 +416,75 @@ body{
     transform: translateY(-5px) scale(1.1);
     box-shadow: 0 6px 15px rgba(0,0,0,0.18);
 }
+/* ================== Mobile Responsiveness ================== */
+
+/* For tablets and small screens */
+@media screen and (max-width: 768px) {
+    /* Hero section stacks vertically */
+    .hero-container {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+        gap: 10px;
+    }
+
+    .hero-text, .hero-image {
+        flex: 1 1 100%;
+        padding: 10px;
+    }
+
+    /* Reduce hero title and paragraph size */
+    .hero-title {
+        font-size: 2em !important; /* override large 100px */
+    }
+
+    .hero-main-para {
+        font-size: 1em !important;
+    }
+
+    /* Buttons smaller and centered */
+    .btn {
+        padding: 8px 16px;
+        font-size: 16px;
+        margin: 10px auto;
+    }
+
+    /* Navbar stacks logo and links */
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .nav-links li {
+        margin: 5px 0;
+    }
+}
+
+/* For small mobile phones */
+@media screen and (max-width: 480px) {
+    .hero-title {
+        font-size: 1.5em !important;
+    }
+
+    .hero-main-para {
+        font-size: 0.9em !important;
+    }
+
+    .skills-container, .hobbies-container, .contact-container {
+        padding: 15px;
+    }
+
+    .social-buttons a {
+        width: 40px;
+        height: 40px;
+    }
+}
 
 
 
